@@ -9,7 +9,9 @@ from urllib.parse import urlparse
 
 from pydantic import BaseModel
 from pydantic_core import ValidationError
-from stac_fastapi.extensions.transaction.request import PartialItem
+from esgf_core_models._vendor.stac_fastapi import (
+    PartialItem
+)
 from stac_pydantic.item import Item
 
 from esgf_core_models.exceptions import (
